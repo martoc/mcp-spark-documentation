@@ -50,7 +50,7 @@ Add to your `.mcp.json` or global settings:
   "mcpServers": {
     "spark-documentation": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-spark-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-spark-documentation:latest"]
     }
   }
 }
